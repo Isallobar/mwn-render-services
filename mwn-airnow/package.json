@@ -1,0 +1,16 @@
+{
+  "name": "mwn-airnow",
+  "version": "1.0.0",
+  "description": "MWN — AirNow AQI, HMS Smoke Plumes, Fire Detections",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}

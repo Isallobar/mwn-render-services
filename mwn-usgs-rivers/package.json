@@ -1,0 +1,16 @@
+{
+  "name": "mwn-usgs-rivers",
+  "version": "1.0.0",
+  "description": "MWN — USGS River Gauges for Maryland with flood stage classification",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
